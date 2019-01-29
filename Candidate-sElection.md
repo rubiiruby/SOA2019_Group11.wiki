@@ -19,5 +19,6 @@ Features list
 - ข้อมูลรายละเอียดของ candidate
 - สร้างหัวข้อในการโหวต
 
+![flow](https://imgur.com/USppFSW.jpg)
 
 
