@@ -4,4 +4,4 @@
                - ดูผลโหวต ณ ตอนนั้นได้
     Role: Voter 
                - ดูผลโหวตได้ตอนหมดระยะเวลา Campaign หรือ Creator ตั้งต่าให้ Campaign ดูผลโหวตได้ตลอดเวลา
-![](https://imgur.com/q2UL6bU)
+![](https://i.imgur.com/q2UL6bU.png)
