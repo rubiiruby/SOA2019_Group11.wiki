@@ -4,3 +4,5 @@
     - กรอกรายละเอียดในแบบฟอร์ม
     - กด "Confirm" 
     - กด "Accept" / "Cancel" เพื่อยืนยันว่าจะไม่สามารถแก้ไขอะไรได้หลังจากนี้ (Dialog Box) 
+
+![](https://imgur.com/XbD8mVi.jpg)
