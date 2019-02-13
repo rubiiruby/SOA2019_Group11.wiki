@@ -6,4 +6,9 @@
 * [Feature 2 สร้างแคมเปญ](https://github.com/rubiiruby/SOA2019_Group11/wiki/Feature-2---%E0%B8%AA%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%87-Campaign)  
 * [Feature 3 ดูแคมเปญ](https://github.com/rubiiruby/SOA2019_Group11/wiki/Feature-3---%E0%B8%94%E0%B8%B9-Campaign)  
 * [Feature 4 โหวต](https://github.com/rubiiruby/SOA2019_Group11/wiki/Feature-4-%E0%B9%82%E0%B8%AB%E0%B8%A7%E0%B8%95)  
-* [What system do](https://github.com/rubiiruby/SOA2019_Group11/wiki/What-system-do)
+[Flow 1 ดูผลโหวต](https://github.com/rubiiruby/SOA2019_Group11/wiki/Flow-1---ดูผลโหวต)
+[Flow 2 โหวตแบบไม่มีแอคเคาท์](https://github.com/rubiiruby/SOA2019_Group11/wiki/Flow-2-โหวตแบบไม่มีแอคเคาท์)
+[Flow 3 โหวตแบบมีแอคเค้าท์](https://github.com/rubiiruby/SOA2019_Group11/wiki/Flow-3-โหวตแบบมีแอคเค้าท์)
+[Flow 4 สร้างแคมเปญ](https://github.com/rubiiruby/SOA2019_Group11/wiki/Flow-4-สร้างแคมเปญ)
+[Flow 5 ลงทะเบียน](https://github.com/rubiiruby/SOA2019_Group11/wiki/Flow-5-ลงทะเบียน)
+
