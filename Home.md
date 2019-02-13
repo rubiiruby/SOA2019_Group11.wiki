@@ -14,5 +14,5 @@
 * [Flow 3 โหวตแบบมีแอคเค้าท์](https://github.com/rubiiruby/SOA2019_Group11/wiki/Flow-3-โหวตแบบมีแอคเค้าท์)
 * [Flow 4 สร้างแคมเปญ](https://github.com/rubiiruby/SOA2019_Group11/wiki/Flow-4-สร้างแคมเปญ)
 * [Flow 5 ลงทะเบียน](https://github.com/rubiiruby/SOA2019_Group11/wiki/Flow-5-ลงทะเบียน)
-* [Flow 6 ดู Report](https://github.com/rubiiruby/SOA2019_Group11/blob/master/wiki-resources/Flow%206.png)
+* [Flow 6 ดู Report](https://github.com/rubiiruby/SOA2019_Group11/wiki/Flow-6-ดู-Report)
 
