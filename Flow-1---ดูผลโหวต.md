@@ -1,3 +1,5 @@
+![](https://i.imgur.com/zNEY8dJ.png)
+
 ### GET /campaign/:id/result
 
 ### Request
@@ -32,5 +34,3 @@
     {
         "error": "Campaign in voting"
     }
-
-![](https://i.imgur.com/zNEY8dJ.png)
