@@ -13,19 +13,19 @@
         "campaign": 123,
         "cadidateScore": [
             {
-                imageurl: "xxxxx",
-                fullname: "Phayut Chan-o-cha",
-                voteresult: 0
+                "imageurl": "xxxxx",
+                "fullname": "Phayut Chan-o-cha",
+                "voteresult": 0
             },
             {
-                imageurl: "yyyyy"
-                fullname: "GM USER"
-                voteresult: 67,000,000
+                "imageurl": "yyyyy"
+                "fullname": "GM USER"
+                "voteresult": 67,000,000
             },
             {
-                imageurl: "zzzzz"
-                fullname: "CM USER"
-                voteresult: 112
+                "imageurl": "zzzzz"
+                "fullname": "CM USER"
+                "voteresult": 112
             }
         ]
     }
