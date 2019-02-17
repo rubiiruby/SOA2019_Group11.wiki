@@ -14,6 +14,7 @@
 
 ### Response (Success) `StatusCode: 200`
     {
+        "vote": {{CHOICE}}
         "result": "success",
         "otp": "3252632": 
     }
