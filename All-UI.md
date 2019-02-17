@@ -1,5 +1,5 @@
 ### Sign up
-1. เลือก "Sign up
+1. เลือก "Sign up"
 2. กรอกรายละเอียดตามแบบฟอร์ม
 3. กด "Confirm"     
 ![](https://imgur.com/p4ELcvx.png)
