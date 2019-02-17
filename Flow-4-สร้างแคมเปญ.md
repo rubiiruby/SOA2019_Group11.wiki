@@ -2,7 +2,9 @@
 
 ### Request
 ##### Header
-    {ds73he8jd0djd30}
+    {
+        "Authorization": "Bearer {{TOKEN}}"
+    }
 ##### Body
     {
 		"name": "2020 United States presidential election",
@@ -24,28 +26,28 @@
 
 	}
 
-### Response (Success)
+### Response (Success) `StatusCode: 200`
     {
-        result: "success"
+        "result": "success"
     }
 
 ### Response (WrongToken) `StatusCode: 401`
     {
-        result: "Unauthorized"
+        "result": "Unauthorized"
     }
 ### Response (NoChoices) `StatusCode: 400`
     {
-        result: "Bad Request"
+        "result": "Bad Request"
     }
 ### Response (NotAUniqueName) `StatusCode: 400`
     {
-        result: "Bad Request"
+        "result": "Bad Request"
     }
 ### Response (WrongExpiredDate) `StatusCode: 400`
     {
-        result: "Gone"
+        "result": "Gone"
     }
 ### Response (WrongParametre) `StatusCode: 400`
     {
-        result: "Bad Request"
+        "result": "Bad Request"
     }
