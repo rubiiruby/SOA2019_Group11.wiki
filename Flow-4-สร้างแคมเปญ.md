@@ -29,7 +29,7 @@
         result: "success"
     }
 
-### Response (WrongToken) '401'
+### Response (WrongToken) `StatusCode: 401`
     {
         result: "Unauthorized"
     }
