@@ -8,7 +8,7 @@
 ##### Body
     {}
 
-### Response (Success)
+### Response (Success) `StatusCode: 200`
     {
         "campaign": 123,
         "cadidateScore": [
