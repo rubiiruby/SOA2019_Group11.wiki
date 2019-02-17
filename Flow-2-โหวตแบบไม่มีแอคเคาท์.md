@@ -10,11 +10,11 @@
 
 ### Response (Success) `StatusCode: 200`
     {
-        result: "success",
+        "result": "success",
         "otp": "3252632": 
     }
 
 ### Response (wrong phone number) `StatusCode: 401`
     {
-        result: "Unauthorized"
+        "result": "Unauthorized"
     }
