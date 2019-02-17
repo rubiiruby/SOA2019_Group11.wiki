@@ -20,7 +20,7 @@
         "Email": "phayut@thai.com"
     }
 
-### Response (Failure Wrong Parameter) `400`
+### Response (Failure Wrong Parameter) `StatusCode: 401`
     {
         "error": "WrongParametre"
     }
