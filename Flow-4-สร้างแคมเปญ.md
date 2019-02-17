@@ -33,7 +33,7 @@
     {
         result: "Unauthorized"
     }
-### Response (NoChoices) '400'
+### Response (NoChoices) `StatusCode: 400`
     {
         result: "Bad Request"
     }
