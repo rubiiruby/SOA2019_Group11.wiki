@@ -14,7 +14,7 @@
         "PhoneNo": "0912345678"
     }
 
-### Response (Success) `201`
+### Response (Success) `StatusCode: 201`
     {
         "fullname": "Phayut Chan-o-cha",
         "Email": "phayut@thai.com"
