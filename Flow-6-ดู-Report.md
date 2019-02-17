@@ -7,7 +7,7 @@
     }
 ##### Body
     {
-	"campaignId": {{CAMPAIGN_ID}}
+        "campaignId": {{CAMPAIGN_ID}}
     }
 
 ### Response (Success) `StatusCode: 200`
