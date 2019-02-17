@@ -2,32 +2,37 @@
 
 ### Request
 ##### Header
-    {ds73he8jd0djd30}
+    {
+        "Authorization": "Bearer {{TOKEN}}"
+    }
 ##### Body
-    {0}
+    {
+        "choiceId": {{CHOICE}}
+    }
 
 ### Response (Success)
     {
-        result: "success"
+        "voted": {{CHOICE}}
+        "result": "success"
     }
 
 ### Response (WrongToken) '401'
     {
-        result: "Unauthorized"
+        "result": "Unauthorized"
     }
 ### Response (NoneOfChoices) '400'
     {
-        result: "Bad Request"
+        "result": "Bad Request"
     }
 ### Response (RepeatedVote) '400'
     {
-        result: "Bad Request"
+        "result": "Bad Request"
     }
 ### Response (ExpiredCampaign) '410'
     {
-        result: "Gone"
+        "result": "Gone"
     }
 ### Response (WrongParametre) '400'
     {
-        result: "Bad Request"
+        "result": "Bad Request"
     }
