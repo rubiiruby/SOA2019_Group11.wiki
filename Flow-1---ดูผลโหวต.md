@@ -30,7 +30,7 @@
         ]
     }
 
-### Response (Failure campaign in voting) `401`
+### Response (Failure campaign in voting) `StatusCode: 401`
     {
         "error": "Campaign in voting"
     }
