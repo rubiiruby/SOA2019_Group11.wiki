@@ -41,7 +41,7 @@
     {
         result: "Bad Request"
     }
-### Response (WrongExpiredDate) '400'
+### Response (WrongExpiredDate) `StatusCode: 400`
     {
         result: "Gone"
     }
