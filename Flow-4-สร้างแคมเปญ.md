@@ -37,7 +37,7 @@
     {
         result: "Bad Request"
     }
-### Response (NotAUniqueName) '400'
+### Response (NotAUniqueName) `StatusCode: 400`
     {
         result: "Bad Request"
     }
