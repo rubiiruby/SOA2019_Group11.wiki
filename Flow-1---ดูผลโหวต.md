@@ -2,7 +2,7 @@
 
 ### GET /campaign/:id/result
 
-### Request
+### Reques
 ##### Header
     {}
 ##### Body
