@@ -4,9 +4,13 @@
 
 ### Request
 ##### Header
-    {Token}
+    {
+        "Authorization": "Bearer {{TOKEN}}"
+    }
 ##### Body
-    {choiceId}
+    {
+        "choiceId": {{CHOICE}}
+    }
 
 ### Response (Success) `StatusCode: 200`
     {
