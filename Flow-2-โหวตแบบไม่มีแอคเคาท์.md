@@ -1,2 +1,20 @@
-![](https://raw.githubusercontent.com/rubiiruby/SOA2019_Group11/master/wiki-resources/no_register_vote.PNG)  
 ![](https://imgur.com/j6SDSJF.png)
+
+### POST /campaign/:id/vote
+
+### Request
+##### Header
+    {Token}
+##### Body
+    {choiceId}
+
+### Response (Success)
+    {
+        result: "success",
+        "otp": "3252632": 
+    }
+
+### Response (wrong phone number) '401'
+    {
+        result: "Unauthorized"
+    }
