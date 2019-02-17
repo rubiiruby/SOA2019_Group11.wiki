@@ -8,7 +8,7 @@
 ##### Body
     {choiceId}
 
-### Response (Success)
+### Response (Success) `StatusCode: 401`
     {
         result: "success",
         "otp": "3252632": 
