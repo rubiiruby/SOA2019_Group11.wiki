@@ -45,7 +45,7 @@
     {
         result: "Gone"
     }
-### Response (WrongParametre) '400'
+### Response (WrongParametre) `StatusCode: 400`
     {
         result: "Bad Request"
     }
