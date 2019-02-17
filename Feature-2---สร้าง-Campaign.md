@@ -1,5 +1,5 @@
 2. สร้าง Campaign
-    เงื่อนไข: Authentication ก่อ
+    เงื่อนไข: Authentication ก่อน
     - กด "Create Campaign" 
     - กรอกรายละเอียดในแบบฟอร์ม
     - กด "Confirm" 
