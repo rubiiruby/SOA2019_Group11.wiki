@@ -1,5 +1,5 @@
 # **Welcome to Candidate-sElection**
-#### SOA2019 Group 11
+#### SOA2019 Group 1
 
 * [Description](https://github.com/rubiiruby/SOA2019_Group11/wiki/Candidate-sElection-Description)  
 
