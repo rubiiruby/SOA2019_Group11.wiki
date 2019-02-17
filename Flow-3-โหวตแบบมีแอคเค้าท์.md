@@ -1,4 +1,4 @@
-![](https://imgur.com/PtqYmK3.pn
+![](https://imgur.com/PtqYmK3.png
 ### Request
 ##### Header
     {ds73he8jd0djd30}
