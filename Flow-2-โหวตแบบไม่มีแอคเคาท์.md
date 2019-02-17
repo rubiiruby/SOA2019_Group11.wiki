@@ -14,7 +14,7 @@
         "otp": "3252632": 
     }
 
-### Response (wrong phone number) '401'
+### Response (wrong phone number) `StatusCode: 401`
     {
         result: "Unauthorized"
     }
