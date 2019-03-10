@@ -1,14 +1,14 @@
 ![](https://imgur.com/dTEod7x.png)
 
+### POST /report/:campaignId
+
 ### Request
 ##### Header
     {
         "Authorization": "Bearer {{TOKEN}}"
     }
 ##### Body
-    {
-        "campaignId": {{CAMPAIGN_ID}}
-    }
+    {}
 
 ### Response (Success) `StatusCode: 200`
     {
