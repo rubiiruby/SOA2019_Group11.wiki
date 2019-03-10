@@ -16,23 +16,23 @@
         "result": "success"
     }
 
-### Response (WrongToken) '401'
+### Response (WrongToken) `401`
     {
         "result": "Unauthorized"
     }
-### Response (NoneOfChoices) '400'
+### Response (NoneOfChoices) `400`
     {
         "result": "Bad Request"
     }
-### Response (RepeatedVote) '400'
+### Response (RepeatedVote) `400`
     {
         "result": "Bad Request"
     }
-### Response (ExpiredCampaign) '410'
+### Response (ExpiredCampaign) `410`
     {
         "result": "Gone"
     }
-### Response (WrongParametre) '400'
+### Response (WrongParametre) `400`
     {
         "result": "Bad Request"
     }
