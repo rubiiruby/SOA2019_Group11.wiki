@@ -1,7 +1,7 @@
 ![](https://imgur.com/dTEod7x.png)
 ![](https://imgur.com/a/cZFeNcq.png)
 
-### POST path/user/signup
+### POST /user/signup
 
 ### Request
 ##### Header
