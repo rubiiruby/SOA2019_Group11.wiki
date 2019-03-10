@@ -10,7 +10,7 @@
         "choiceId": {{CHOICE}}
     }
 
-### Response (Success)
+### Response (Success) `200`
     {
         "voted": {{CHOICE}}
         "result": "success"
