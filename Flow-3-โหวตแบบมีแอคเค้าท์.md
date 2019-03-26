@@ -1,4 +1,4 @@
-![](https://imgur.com/PtqYmK3.png)
+![](https://github.com/rubiiruby/SOA2019_Group11/blob/master/wiki-resources/member%20vote.png)
 
 ### Request
 ##### Header
