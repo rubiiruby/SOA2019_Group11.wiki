@@ -1,4 +1,4 @@
-![](https://imgur.com/dTEod7x.png)
+![](https://github.com/rubiiruby/SOA2019_Group11/blob/master/wiki-resources/report.png)
 
 ### POST /report/:campaignId
 
