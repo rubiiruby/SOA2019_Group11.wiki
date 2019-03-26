@@ -1,4 +1,4 @@
-![](https://i.imgur.com/zNEY8dJ.png)
+![](https://github.com/rubiiruby/SOA2019_Group11/blob/master/wiki-resources/get%20result%201.jpg)
 
 ### GET /campaign/:id/result
 
