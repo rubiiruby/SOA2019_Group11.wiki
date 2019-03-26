@@ -1,4 +1,4 @@
-![](https://imgur.com/j6SDSJF.png)
+![](https://github.com/rubiiruby/SOA2019_Group11/blob/master/wiki-resources/non%20member%20vote.jpg)
 
 ### POST /campaign/:id/vote
 
