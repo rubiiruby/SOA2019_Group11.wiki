@@ -1,4 +1,5 @@
-![](https://github.com/rubiiruby/SOA2019_Group11/blob/master/wiki-resources/member%20vote.png)
+![](https://github.com/rubiiruby/SOA2019_Group11/blob/master/wiki-resources/vote.png)
+## GET /campaignId
 
 ### Request
 ##### Header
