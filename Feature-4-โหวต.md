@@ -3,4 +3,4 @@
      - เลือกผลโหวตที่ต้องการ
      - กด "Accept" / "Cancel" เพื่อยืนยันว่าจะไม่สามารถแก้ไขอะไรได้หลังจากนี้ (Dialog Box)
 
-![](https://imgur.com/BZEWHOj.jpg)
+![](https://github.com/rubiiruby/SOA2019_Group11/blob/master/wiki-resources/vote.png)
