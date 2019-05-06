@@ -1,10 +1,8 @@
 ### * ดูผลโหวต
 ![](https://i.imgur.com/zNEY8dJ.png)  
 ### * โหวต
-![](https://github.com/rubiiruby/SOA2019_Group11/blob/master/wiki-resources/WhatSystemDo2.PNG) 
 ![](https://imgur.com/PtqYmK3.png)
 ### * สร้างแคมเปญ
-![](https://github.com/rubiiruby/SOA2019_Group11/blob/master/wiki-resources/WhatSystemDo1.PNG)  
 ![](https://imgur.com/q7su5Ei.png)
 ### * ลงทะเบียน
 ![](https://imgur.com/dTEod7x.png)
